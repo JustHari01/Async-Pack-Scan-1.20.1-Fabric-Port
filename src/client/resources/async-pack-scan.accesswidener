@@ -1,0 +1,5 @@
+accessWidener	v2	named
+
+accessible class net/minecraft/client/gui/screen/pack/ResourcePackOrganizer$DisabledPack
+
+accessible class net/minecraft/client/gui/screen/pack/ResourcePackOrganizer$EnabledPack

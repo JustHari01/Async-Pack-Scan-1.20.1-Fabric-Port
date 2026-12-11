@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "async-pack-scan",
+  "version": "${version}",
+  "name": "Async Pack Scan (UNOFFICIAL)",
+  "description": "Unofficial MIT-licensed Fabric backport of Async Pack Scan for Minecraft 1.20.1.",
+  "authors": ["JFronny", "Hari_Porter"],
+  "contact": {
+    "homepage": "https://github.com/JustHari01/Async-Pack-Scan-1.20.1-Fabric-Port",
+    "issues": "https://github.com/JustHari01/Async-Pack-Scan-1.20.1-Fabric-Port/issues",
+    "sources": "https://github.com/JustHari01/Async-Pack-Scan-1.20.1-Fabric-Port"
+  },
+  "license": "MIT",
+  "environment": "client",
+  "icon": "assets/async-pack-scan/icon.png",
+  "mixins": [
+    "async-pack-scan.mixins.json",
+    {
+      "config": "async-pack-scan.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "accessWidener": "async-pack-scan.accesswidener",
+  "depends": {
+    "fabricloader": ">=0.14.22",
+    "minecraft": "1.20.1"
+  },
+  "custom": {
+    "loom:injected_interfaces": {
+      "net/minecraft/class_3283": ["io/gitlab/jfronny/aps/AsyncResourcePackManager"]
+    }
+  }
+}

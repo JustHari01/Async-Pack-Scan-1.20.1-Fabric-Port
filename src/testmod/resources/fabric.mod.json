@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "async-pack-scan-testmod",
+  "name": "Async Pack Scan Testmod",
+  "version": "1.0",
+  "environment": "*",
+  "entrypoints": {},
+  "mixins": ["async-pack-scan-testmod.mixins.json"]
+}
