@@ -6,11 +6,13 @@ An unofficial Fabric backport of Async Pack Scan for Minecraft 1.20.1.
 
 The resource-pack organizer can rescan available packs while it is resized or refreshed. This backport moves that scan to a worker thread and synchronizes updates to the enabled and disabled pack lists, reducing pauses while managing packs.
 
-The upstream project warns that Minecraft's pack scanning code was designed to run synchronously and that asynchronous scanning may expose edge-case crashes. The port keeps that behavior and should be treated as an early release until client testing is complete.
+The upstream project warns that Minecraft's pack scanning code was designed to run synchronously and that asynchronous scanning may expose edge-case crashes. The port keeps that behavior and should be treated as an early release while compatibility testing continues.
 
 ## Test status
 
-The project builds with Gradle 8.8. A dedicated 1.20.1 test server reached the ready state and shut down cleanly with Fabric Loader 0.14.22. This smoke test does not exercise the client resource-pack screen, so client-side behavior still needs in-game verification.
+Build with Java 21 and Gradle 8.8 using the remapJar task. The release JAR includes the MIT license.
+
+An isolated Minecraft 1.20.1 client with Fabric Loader 0.16.14 opened the resource-pack screen. The test renamed a local pack twice and requested 12 refreshes after each rename. The available list reflected both changes and the selected packs stayed unchanged. Large pack collections and other pack-management mods remain untested.
 
 ## Compatibility
 

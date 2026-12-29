@@ -17,3 +17,7 @@ jfMod {
 loom {
     accessWidenerPath.set(file("src/client/resources/async-pack-scan.accesswidener"))
 }
+
+tasks.named<Jar>("jar") {
+    from("LICENSE")
+}
